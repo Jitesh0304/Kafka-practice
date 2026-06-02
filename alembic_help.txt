@@ -1,0 +1,26 @@
+alembic init migrations
+    # if required change {script_location} in alembic.ini file
+
+
+alembic revision --autogenrate -m "create table"
+    OR
+alembic -c src/database/migrations/alembic.ini revision --autogenerate -m "create table"
+
+
+alembic upgrade head
+    OR
+alembic -c src/database/migrations/alembic.ini upgrade head
+
+
+alembic downgrade head
+    OR
+alembic -c src/database/migrations/alembic.ini downgrade head
+
+
+
+alembic current
+alembic history
+alembic head
+alembic branches
+
+
